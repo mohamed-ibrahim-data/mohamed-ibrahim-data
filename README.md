@@ -33,6 +33,13 @@ My goal is to build scalable and reliable data solutions and start my profession
 - Advanced SQL data analytics project showcasing trend analysis, cumulative analysis, performance metrics, segmentation, and reporting to generate business insights from structured datasets.
 
 </td>
+
+<td>
+
+### Retail Sales Data Pipeline
+- This project is an end-to-end Automated ETL (Extract, Transform, Load) Pipeline built with Python. It processes real-world retail company data, extracting it from raw CSV files, applying complex business transformations, and loading it into a structured SQL Server Datawarehouse. The primary objective of this pipeline is to prepare clean, analytical-ready datasets for future Business Intelligence (BI) and dashboarding purposes.
+</td>
+
 <td>
 
 ### SQL Data Warehouse
