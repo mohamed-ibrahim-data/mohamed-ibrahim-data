@@ -1,16 +1,16 @@
 ## Hi, I'm Mohamed Ibrahim 👋
 
 - 🚀 Data Engineering Trainee at Digital Egypt Pioneers Initiative (DEPI)
-- 🐍 Developing my skills in Python and Pandas for data processing
-- 💾 Strong SQL Skills (Joins, CTEs, Window Functions, Aggregations)
-- 🗄️ Working with SQL Server and Data Warehousing
+- 🐍 Build batch ETL pipelines with Python, Pandas, and PySpark
+- 💾 Write SQL with joins, CTEs, window functions, and aggregations
+- 🗄️ Design dimensional data warehouses in PostgreSQL and SQL Server
 ---
 
 ## 🚀 About Me
 
 I am a Data Engineering Trainee at the Digital Egypt Pioneers Initiative (DEPI), passionate about building data solutions and working with data pipelines.
 
-I have strong SQL fundamentals and hands-on experience with SQL Server, Data Warehousing, ETL processes, and data transformation. I am currently developing my Python and Pandas skills to strengthen my data engineering capabilities.
+I build ETL pipelines and dimensional data models that turn raw data into datasets ready for reporting. My project work includes PySpark batch processing, PostgreSQL and SQL Server warehouses, and Docker Compose. I've also worked with Kafka for streaming and Airflow for orchestration.
 
 My goal is to build scalable and reliable data solutions and start my professional career as a Data Engineer.
 
@@ -20,10 +20,26 @@ My goal is to build scalable and reliable data solutions and start my profession
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+- **Data engineering:** ETL/ELT, dimensional modeling, star schemas, medallion architecture, data quality, and batch and stream processing.
+- **Also familiar with:** NumPy, Linux, Databricks, Hadoop, and Azure fundamentals.
 
 ---
 
 ## 🚀 Featured Data Projects
+
+### [Emergency Room Data Management & Decision Support System](https://github.com/mohamed-ibrahim-data/Emergency-Room-Data-Management-Decision-Support-System)
+**DEPI Capstone | Batch Data Engineer & Team Lead**
+
+- Configured Docker Compose and built a PySpark batch ETL pipeline that processed 15,000 simulated ER visits through Bronze, Silver, and Gold layers.
+- Designed a PostgreSQL star schema and loaded cleaned visit data for Grafana reporting.
 
 <table>
 <tr>
