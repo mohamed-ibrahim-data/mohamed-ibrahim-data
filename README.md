@@ -1,18 +1,16 @@
 ## Hi, I'm Mohamed Ibrahim 👋
 
-- 🚀 Data Engineering Trainee at Digital Egypt Pioneers Initiative (DEPI)
-- 🐍 Build batch ETL pipelines with Python, Pandas, and PySpark
-- 💾 Write SQL with joins, CTEs, window functions, and aggregations
-- 🗄️ Design dimensional data warehouses in PostgreSQL and SQL Server
+- 🚀 Data Engineer with hands-on experience in batch ETL, data warehousing, and streaming data
+- 🐍 Build data pipelines with Python, Pandas, and PySpark
+- 💾 Write advanced SQL and design dimensional models in SQL Server and PostgreSQL
+
 ---
 
 ## 🚀 About Me
 
-I am a Data Engineering Trainee at the Digital Egypt Pioneers Initiative (DEPI), passionate about building data solutions and working with data pipelines.
+I'm a Data Engineering Trainee at Yasmeen AI and the Digital Egypt Pioneers Initiative (DEPI). I design data ingestion flows, build ETL pipelines, and model data for reporting and analytics.
 
-I build ETL pipelines and dimensional data models that turn raw data into datasets ready for reporting. My project work includes PySpark batch processing, PostgreSQL and SQL Server warehouses, and Docker Compose. I've also worked with Kafka for streaming and Airflow for orchestration.
-
-My goal is to build scalable and reliable data solutions and start my professional career as a Data Engineer.
+I'm looking for a Data Engineering Internship or Junior Data Engineer role.
 
 ---
 
@@ -29,41 +27,19 @@ My goal is to build scalable and reliable data solutions and start my profession
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 - **Data engineering:** ETL/ELT, dimensional modeling, star schemas, medallion architecture, data quality, and batch and stream processing.
-- **Also familiar with:** NumPy, Linux, Databricks, Hadoop, and Azure fundamentals.
+- **Data processing and quality:** NumPy, data cleaning and transformation, and CDC.
+- **Also familiar with:** Linux, Databricks, Hadoop, and Azure fundamentals.
 
 ---
 
 ## 🚀 Featured Data Projects
 
-### [Emergency Room Data Management & Decision Support System](https://github.com/mohamed-ibrahim-data/Emergency-Room-Data-Management-Decision-Support-System)
-**DEPI Capstone | Batch Data Engineer & Team Lead**
-
-- Configured Docker Compose and built a PySpark batch ETL pipeline that processed 15,000 simulated ER visits through Bronze, Silver, and Gold layers.
-- Designed a PostgreSQL star schema and loaded cleaned visit data for Grafana reporting.
-
-<table>
-<tr>
-<td>
-
-### Exploratory Data Analysis (EDA) 
-- Advanced SQL data analytics project showcasing trend analysis, cumulative analysis, performance metrics, segmentation, and reporting to generate business insights from structured datasets.
-
-</td>
-
-<td>
-
-### Retail Sales Data Pipeline
-- This project is an end-to-end Automated ETL (Extract, Transform, Load) Pipeline built with Python. It processes real-world retail company data, extracting it from raw CSV files, applying complex business transformations, and loading it into a structured SQL Server data warehouse. The primary objective of this pipeline is to prepare clean, analytical-ready datasets for future Business Intelligence (BI) and dashboarding purposes.
-</td>
-
-<td>
-
-### SQL Data Warehouse
-- Built a Data Warehouse consolidating data from CRM and ERP systems, performing ETL, data cleaning, and transformation to create analytics-ready datasets.
-
-</td>
-</tr>
-</table>
+| Project | What I built | Technologies |
+| --- | --- | --- |
+| [Emergency Room Data Management & Decision Support System](https://github.com/mohamed-ibrahim-data/Emergency-Room-Data-Management-Decision-Support-System)<br>Dec 2026 · DEPI Capstone | Led the team and owned the batch pipeline. Configured Docker Compose, processed **15,000 simulated ER visits** through Bronze, Silver, and Gold layers, and designed a PostgreSQL star schema for Grafana reporting. | PySpark, PostgreSQL, Docker Compose, Grafana |
+| [Retail Sales Data Pipeline](https://github.com/mohamed-ibrahim-data/Retail-Sales-Data-Pipeline)<br>Aug 2026 | Built a Python ETL pipeline that reads retail CSVs, applies business rules, and loads cleaned data into a SQL Server warehouse for downstream reporting. | Python, SQL Server |
+| [SQL Exploratory Data Analysis](https://github.com/mohamed-ibrahim-data/SQL-Exploratory-Data-Analysis-EDA-)<br>Mar 2026 | Wrote SQL queries for trend analysis, running totals, and performance segmentation. Produced reporting outputs from structured business data. | SQL, SQL Server |
+| [SQL Data Warehouse](https://github.com/mohamed-ibrahim-data/SQL-Data-Warehouse-Project)<br>Feb 2026 | Integrated CRM and ERP data into a SQL Server warehouse using Bronze, Silver, and Gold layers. Cleaned and transformed source data into fact and dimension tables for analytics. | SQL Server, T-SQL, Stored Procedures |
 
 ---
 
